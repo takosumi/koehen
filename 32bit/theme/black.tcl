@@ -64,15 +64,18 @@ namespace eval ttk::theme::black {
         -indicatorbackground "#ffffff" -indicatormargin {1 1 4 1}
 
     ttk::style configure TEntry \
-        -fieldbackground #ffffff \
-        -foreground #000000 \
+        -fieldbackground $colors(-lighter) \
+        -foreground #ffffff \
         -padding {2 0}
+
     ttk::style configure TCombobox \
-        -fieldbackground #ffffff \
-        -foreground #000000 \
+        -fieldbackground $colors(-lighter) \
+        -foreground #ffffff \
         -padding {2 0}
+
     ttk::style configure TSpinbox \
-        -foreground #000000
+        -fieldbackground $colors(-lighter) \
+        -foreground #ffffff
 
     ttk::style configure TNotebook.Tab \
         -padding {6 2 6 2}
@@ -90,35 +93,35 @@ namespace eval ttk::theme::black {
 
 # A few tricks for Tablelist.
 
-namespace eval ::tablelist:: {
-
-  proc blackTheme {} {
-    variable themeDefaults
-
-    array set colors [array get ttk::theme::black::colors]
-
-    array set themeDefaults [list \
-      -background      "#000000" \
-      -foreground      "#ffffff" \
-      -disabledforeground $colors(-disabledfg) \
-      -stripebackground      "#191919" \
-      -selectbackground      "#4a6984" \
-      -selectforeground      "#8b8b00" \
-      -selectborderwidth 0 \
-      -font        TkTextFont \
-      -labelbackground    $colors(-frame) \
-      -labeldisabledBg    "#dcdad5" \
-      -labelactiveBg    "#eeebe7" \
-      -labelpressedBg    "#eeebe7" \
-      -labelforeground    #ffffff \
-      -labeldisabledFg    "#999999" \
-      -labelactiveFg    #ffffff \
-      -labelpressedFg    #ffffff \
-      -labelfont    TkDefaultFont \
-      -labelborderwidth    2 \
-      -labelpady    1 \
-      -arrowcolor    "" \
-      -arrowstyle    sunken10x9 \
-      ]
-  }
-}
+#namespace eval ::tablelist:: {
+#
+#  proc blackTheme {} {
+#    variable themeDefaults
+#
+#    array set colors [array get ttk::theme::black::colors]
+#
+#    array set themeDefaults [list \
+#      -background      "#000000" \
+#      -foreground      "#ffffff" \
+#      -disabledforeground $colors(-disabledfg) \
+#      -stripebackground      "#191919" \
+#      -selectbackground      "#4a6984" \
+#      -selectforeground      "#8b8b00" \
+#      -selectborderwidth 0 \
+#      -font        TkTextFont \
+#      -labelbackground    $colors(-frame) \
+#      -labeldisabledBg    "#dcdad5" \
+#      -labelactiveBg    "#eeebe7" \
+#      -labelpressedBg    "#eeebe7" \
+#      -labelforeground    #ffffff \
+#      -labeldisabledFg    "#999999" \
+#      -labelactiveFg    #ffffff \
+#      -labelpressedFg    #ffffff \
+#      -labelfont    TkDefaultFont \
+#      -labelborderwidth    2 \
+#      -labelpady    1 \
+#      -arrowcolor    "" \
+#      -arrowstyle    sunken10x9 \
+#      ]
+#  }
+#}

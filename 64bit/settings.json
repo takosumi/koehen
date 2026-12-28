@@ -1,0 +1,7 @@
+{
+    "vowel_suffix": [
+        ["_a", "_i", "_u", "_e", "_o"],
+        ["あ", "い", "う", "え", "お"]
+    ],
+    "color_list": ["deepskyblue", "orange", "lawngreen", "crimson", "magenta"]
+}

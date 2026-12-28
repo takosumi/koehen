@@ -1,0 +1,54 @@
+name: バグ報告
+description: 正常でないと思われる動作を報告することができます。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "「こえへん！」をご利用いただき、ありがとうございます。<br>このフォームは、あなたが発見したバグについて開発者に報告するためのものです。"
+  - type: markdown
+    attributes:
+      value: "### 注意事項"
+  - type: markdown
+    attributes:
+      value: |
+       - **変換品質の問題のみを内容とする報告は、原則として受理しません。**
+       - **報告の前に、設定を変えるなどして解決しないか試していただくようお願いします。**
+       - ご報告いただいても、開発者において影響が軽微だと判断したバグは修正しないことがあります。ご了承ください。
+  - type: markdown
+    attributes:
+      value: "### フォームの記入方法"
+  - type: markdown
+    attributes:
+      value: |
+        1. バグの内容を簡潔に表すタイトルを、上の入力欄に記入してください。
+        1. 以下の各項目を記入してください。
+        1. ファイルをアップロードするときには、アップロードしたいファイルをまとめたフォルダをzip圧縮したものをアップロードすることをおすすめします。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 発生した動作
+      description: "**発生した動作について**説明してください。"
+    validations:
+      required: true
+  - type: textarea
+    id: how-to-reproduce
+    attributes:
+      label: 再現方法
+      description: "**上の項目に記入した動作を再現する方法**を説明してください。"
+    validations:
+      required: true
+  - type: textarea
+    id: what-expected
+    attributes:
+      label: 期待される動作
+      description: "あなたが**どのような動作を予想していたか**を説明してください。"
+    validations:
+      required: true
+  - type: textarea
+    id: version
+    attributes:
+      label: OSのバージョン
+      description: "ご使用のWindowsのバージョンをお知らせください。<br>Windowsのバージョンは、「ファイル名を指定して実行」(WindowsキーとRキーを同時押し)に、`winver`と入力してEnterを押すことで確認できます。"
+      value: Windows11 26H2
+    validations:
+      required: true
